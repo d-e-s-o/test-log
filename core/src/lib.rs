@@ -74,6 +74,7 @@ pub fn try_test(attr: Tokens, input: ItemFn) -> syn::Result<Tokens> {
   let ItemFn {
     attrs,
     vis,
+    modifiers: _,
     sig,
     mut block,
   } = input;
